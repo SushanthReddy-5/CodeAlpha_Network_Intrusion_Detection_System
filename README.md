@@ -113,3 +113,20 @@ inside an authorized Kali Linux virtual machine.
 This project demonstrates the practical implementation
 of signature-based network monitoring, custom rule
 development and security alert analysis using Suricata.
+
+## Demonstration Screenshots
+
+### 1. Suricata Installation
+![Installation](screenshots/01-suricata-installation.png)
+
+### 2. Custom Detection Rules
+![Custom Rules](screenshots/02-custom-rules.png)
+
+### 3. Configuration Validation
+![Validation](screenshots/03-configuration-validation.png)
+
+### 4. Live Network Monitoring
+![Monitoring](screenshots/04-live-monitoring.png)
+
+### 5. Security Detection Results
+![Detection Results](screenshots/05-detection-results.png)
