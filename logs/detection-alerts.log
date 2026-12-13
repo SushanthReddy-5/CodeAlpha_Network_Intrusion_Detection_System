@@ -1,0 +1,10 @@
+12/13/2026-10:39:00.979928  [**] [1:1000001:1] CodeAlpha LAB ICMP Echo Request Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.1:8 -> 127.0.0.1:0
+12/13/2026-10:39:01.981391  [**] [1:1000001:1] CodeAlpha LAB ICMP Echo Request Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.1:8 -> 127.0.0.1:0
+12/13/2026-10:39:02.988760  [**] [1:1000001:1] CodeAlpha LAB ICMP Echo Request Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.1:8 -> 127.0.0.1:0
+12/13/2026-10:39:04.011797  [**] [1:1000001:1] CodeAlpha LAB ICMP Echo Request Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.1:8 -> 127.0.0.1:0
+12/13/2026-10:44:01.977587  [**] [1:1000001:1] CodeAlpha LAB ICMP Echo Request Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.1:8 -> 127.0.0.1:0
+12/13/2026-10:44:02.987349  [**] [1:1000001:1] CodeAlpha LAB ICMP Echo Request Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.1:8 -> 127.0.0.1:0
+12/13/2026-10:44:04.015825  [**] [1:1000001:1] CodeAlpha LAB ICMP Echo Request Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.1:8 -> 127.0.0.1:0
+12/13/2026-10:44:05.039252  [**] [1:1000001:1] CodeAlpha LAB ICMP Echo Request Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.1:8 -> 127.0.0.1:0
+12/13/2026-10:44:10.065949  [**] [1:1000003:1] CodeAlpha LAB TCP Connection Detected [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:44912 -> 127.0.0.1:8080
+12/13/2026-10:44:10.078303  [**] [1:1000002:1] CodeAlpha LAB HTTP Test Pattern Detected [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:44912 -> 127.0.0.1:8080
